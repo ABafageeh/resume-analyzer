@@ -1,0 +1,6 @@
+{
+  "Software Engineer": ["Python", "OOP", "Git", "Algorithms", "Data Structures"],
+  "Data Analyst": ["Python", "Pandas", "Data Analysis", "Excel", "Statistics"],
+  "Web Developer": ["HTML", "CSS", "JavaScript", "Flask", "Python"],
+  "Machine Learning Engineer": ["Python", "scikit-learn", "ML", "Data Preprocessing", "Numpy"]
+} 
